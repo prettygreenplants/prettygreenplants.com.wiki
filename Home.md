@@ -1,5 +1,9 @@
 Welcome to the prettygreenplants.com wiki!
 
+----
+
+## How to get started working with Pretty Green Plants board ##
+
 We have created a [ZenHub](http://www.zenhub.com) account for the **prettygreenplants** organization. ZenHub is the only project management tool integrated natively in GitHub – created specifically for fast-moving, software-driven teams.
 
 ----
